@@ -1,0 +1,5 @@
+LIBRARY VkLayer_beamng_vram_opt
+EXPORTS
+  vkNegotiateLoaderLayerInterfaceVersion
+  vkGetInstanceProcAddr
+  vkGetDeviceProcAddr

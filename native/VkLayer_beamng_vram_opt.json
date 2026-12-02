@@ -1,0 +1,17 @@
+{
+  "file_format_version": "1.1.2",
+  "layer": {
+    "name": "VK_LAYER_BEAMNG_vram_opt",
+    "type": "GLOBAL",
+    "library_path": ".\\VkLayer_beamng_vram_opt.dll",
+    "api_version": "1.4.303",
+    "implementation_version": "2",
+    "description": "BeamNG.drive Vulkan VRAM/WDDM Optimizer v2.1 (DXGI Reservation + Zero-Stall Read-Only Telemetry)",
+    "functions": {
+      "vkNegotiateLoaderLayerInterfaceVersion": "vkNegotiateLoaderLayerInterfaceVersion"
+    },
+    "disable_environment": {
+      "DISABLE_VK_LAYER_BEAMNG_VRAM_OPT": "1"
+    }
+  }
+}
